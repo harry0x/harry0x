@@ -54,12 +54,4 @@
 
 ---
 
-### 📊 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harry0x&theme=github-compact&hide_border=true" alt="Contribution graph" />
-</p>
-
----
-
 <p align="center">💡 Always building something. Feel free to reach out for collaboration or freelance work!</p>
