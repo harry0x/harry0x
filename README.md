@@ -47,6 +47,7 @@
 | 📸 **Reminisce** | Turns photos into vintage film prints with film stock looks | React, TypeScript, Vite, Tailwind | [Code](https://github.com/harry0x/reminisce) · [Live](https://reminisce-brown.vercel.app) |
 | ✂️ **ChunkIt** | Splits long videos into perfectly sized segments | TypeScript, Express, FFmpeg, Prisma | [Frontend](https://github.com/harry0x/chunkit-front) · [Backend](https://github.com/harry0x/chunkit-backend) · [Live](https://chunkit-front.vercel.app/) |
 | ⚔️ **VersusAI** | Ask once, compare answers from multiple AI models side by side | React, Express, LangChain, LangGraph | [Frontend](https://github.com/harry0x/ai-battle-front) · [Backend](https://github.com/harry0x/ai-battle-backend) · [Live](https://versus-ai-chi.vercel.app) |
+| 📱 **Remob** | Animated store to buy, sell & verify phones with cart and smooth scroll | React 19, Vite, Tailwind, GSAP, Lenis | [Code](https://github.com/harry0x/remob) · [Live](https://harry0x.github.io/remob/) |
 | 💰 **PowerLedger** | Hisab-kitab ledger & finance mobile app with admin/user roles | React Native, Redux Toolkit, TypeScript | [Code](https://github.com/harry0x/powerledger) |
 | 📄 **AI Resume Builder** | AI-powered resume builder | Next.js, MongoDB, Gemini | [Code](https://github.com/harry0x/ai-resume-builder) |
 | 🍎 **macOS Web** | Fully interactive macOS desktop in the browser | React, Tailwind, Framer Motion | [Code](https://github.com/harry0x/macOS) · [Live](https://mac-os-seven-tau.vercel.app/) |
