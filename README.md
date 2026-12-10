@@ -11,7 +11,7 @@
 
 ### 🧑‍💻 About me
 
-- 💼 Full-stack developer with **2.5+ years** of experience building web and mobile apps for real clients
+- 💼 Full Stack developer with **2.5+ years** of experience building web and mobile apps for real clients
 - 🚀 I build end to end: **React / Next.js** frontends, **Node.js / Laravel** APIs and **React Native** apps on the Play Store
 - 🤖 Currently going deeper into **AI engineering**: LLM apps, RAG, vector databases and agents
 - 🎓 Pursuing an **MCA** (Machine Learning & AI) from LPU
